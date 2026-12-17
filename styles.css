@@ -1,0 +1,777 @@
+
+/* =====================================
+   INGREDIMARK – GALVENAIS DIZAINS
+   ===================================== */
+
+:root {
+  --white: #FFFFFF;
+  --sage: #A9BDA8;
+  --green: #43845A;
+  --green-dark: #244B35;
+  --red: #9E3039;
+  --text: #303832;
+  --muted: #657067;
+  --light: #F7F9F6;
+  --border: #E1E8E0;
+  --shadow: 0 8px 28px rgba(36, 75, 53, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.container {
+  width: min(1160px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =====================================
+   GALVENE
+   ===================================== */
+
+.site-header {
+  background: var(--white);
+  border-bottom: 3px solid var(--sage);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  min-height: 104px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  line-height: 1.2;
+}
+
+.logo-name {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: var(--green-dark);
+}
+
+.logo-caption {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: var(--red);
+  margin-top: 5px;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--green-dark);
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+  color: var(--red);
+}
+
+/* =====================================
+   GALVENAIS IEVADS
+   ===================================== */
+
+.hero {
+  background: linear-gradient(
+    115deg,
+    #F7F9F6 0%,
+    #EDF3EC 100%
+  );
+  border-bottom: 1px solid var(--border);
+  padding: 110px 0 120px;
+}
+
+.hero-content {
+  max-width: 1160px;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin: 0 0 20px;
+}
+
+.hero h1 {
+  max-width: 900px;
+  color: var(--green-dark);
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin: 0 0 30px;
+}
+
+.hero-subtitle {
+  max-width: 850px;
+  color: var(--green);
+  font-size: 25px;
+  line-height: 1.45;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+
+.hero-description {
+  max-width: 780px;
+  color: var(--muted);
+  font-size: 18px;
+  margin: 0 0 32px;
+}
+
+/* =====================================
+   POGAS
+   ===================================== */
+
+.button {
+  display: inline-block;
+  padding: 15px 28px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.button-primary {
+  background: var(--green);
+  color: var(--white);
+}
+
+.button-primary:hover {
+  background: var(--green-dark);
+  transform: translateY(-2px);
+}
+
+.button-secondary {
+  background: var(--red);
+  color: var(--white);
+}
+
+.button-secondary:hover {
+  background: #7E242D;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   VISAS SADAĻAS
+   ===================================== */
+
+.section {
+  padding: 90px 0;
+}
+
+.section-light {
+  background: var(--light);
+}
+
+.section-sage {
+  background: #EDF3EC;
+}
+
+.section-heading {
+  max-width: 780px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.section-heading h2,
+.about-content h2,
+.design-text h2 {
+  color: var(--green-dark);
+  font-size: clamp(30px, 3.5vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+  margin: 0 0 22px;
+}
+
+.section-heading > p:last-child {
+  color: var(--muted);
+  font-size: 17px;
+}
+
+/* =====================================
+   PAKALPOJUMI
+   ===================================== */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--green);
+  border-radius: 9px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+}
+
+.service-card:nth-child(2) {
+  border-top-color: var(--red);
+}
+
+.service-card h3 {
+  color: var(--green-dark);
+  font-size: 21px;
+  line-height: 1.35;
+  margin: 0 0 14px;
+}
+
+.service-card p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 16px;
+}
+
+/* =====================================
+   DIZAINS
+   ===================================== */
+
+.design-section {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.design-text p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.design-highlight {
+  background: var(--green-dark);
+  color: var(--white);
+  padding: 55px 35px;
+  border-radius: 10px;
+  text-align: center;
+  border-bottom: 7px solid var(--red);
+  box-shadow: var(--shadow);
+}
+
+.design-company {
+  display: block;
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.design-name {
+  display: block;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.design-role {
+  display: block;
+  color: var(--sage);
+  margin-top: 8px;
+}
+
+/* =====================================
+   KAM PALĪDZAM
+   ===================================== */
+
+.audience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.audience-item {
+  padding: 28px;
+  border-left: 4px solid var(--green);
+  background: var(--light);
+}
+
+.audience-item:nth-child(2) {
+  border-left-color: var(--red);
+}
+
+.audience-item h3 {
+  color: var(--green-dark);
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+
+.audience-item p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* =====================================
+   PAR INGREDIMARK
+   ===================================== */
+
+.about-content {
+  max-width: 850px;
+}
+
+.about-content p {
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.about-emphasis {
+  border-left: 5px solid var(--red);
+  padding: 18px 25px;
+  background: var(--white);
+  color: var(--green-dark) !important;
+  font-weight: 700;
+}
+
+/* =====================================
+   AKTUALITĀTES
+   ===================================== */
+
+.news-card {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--red);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.news-date {
+  color: var(--red);
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.news-card h3 {
+  color: var(--green-dark);
+  font-size: 27px;
+  line-height: 1.3;
+}
+
+.news-card p {
+  color: var(--muted);
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--green);
+  font-weight: 700;
+  border-bottom: 2px solid var(--red);
+  padding-bottom: 3px;
+  margin-top: 10px;
+}
+
+.text-link:hover {
+  color: var(--red);
+}
+
+.news-note {
+  max-width: 850px;
+  margin: 25px auto 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* =====================================
+   KONTAKTI
+   ===================================== */
+
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--green);
+  border-radius: 9px;
+  padding: 38px;
+  box-shadow: var(--shadow);
+}
+
+.contact-card:nth-child(2) {
+  border-top-color: var(--red);
+}
+
+.contact-card h3 {
+  color: var(--green-dark);
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 0 0 20px;
+}
+
+.contact-company {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--green);
+  margin-bottom: 5px;
+}
+
+.contact-card p {
+  color: var(--muted);
+}
+
+.phone-link {
+  display: block;
+  color: var(--green-dark);
+  font-size: 23px;
+  font-weight: 800;
+  margin: 20px 0;
+}
+
+.phone-link:hover {
+  color: var(--red);
+}
+
+/* WHATSAPP POGA UN SIMBOLS */
+
+.whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #25D366;
+  color: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.2s ease;
+}
+
+.whatsapp-link:hover {
+  background: #159B4A;
+}
+
+.whatsapp-link svg {
+  display: block;
+  width: 23px;
+  height: 23px;
+  min-width: 23px;
+  max-width: 23px;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   KĀJENE
+   ===================================== */
+
+.site-footer {
+  background: var(--green-dark);
+  color: var(--white);
+  padding: 45px 0;
+  text-align: center;
+  border-top: 6px solid var(--red);
+}
+
+.footer-logo {
+  display: inline-block;
+  color: var(--white);
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.site-footer p {
+  color: #DCE7DD;
+}
+
+.copyright {
+  font-size: 13px;
+  margin-top: 30px;
+  color: var(--sage) !important;
+}
+
+/* =====================================
+   PLANŠETES
+   ===================================== */
+
+@media (max-width: 900px) {
+
+  .header-inner {
+    flex-direction: column;
+    padding: 20px 0;
+    gap: 18px;
+  }
+
+  .main-nav {
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .services-grid,
+  .audience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .design-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+/* =====================================
+   MOBILIE TELEFONI
+   ===================================== */
+
+@media (max-width: 600px) {
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  body {
+    font-size: 16px;
+  }
+
+  .header-inner {
+    min-height: auto;
+  }
+
+  .logo-name {
+    font-size: 30px;
+  }
+
+  .main-nav {
+    gap: 10px 18px;
+  }
+
+  .main-nav a {
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 75px 0 80px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+    letter-spacing: -1px;
+  }
+
+  .hero-subtitle {
+    font-size: 21px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .services-grid,
+  .audience-grid,
+  .contacts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card,
+  .contact-card {
+    padding: 25px;
+  }
+
+  .news-card {
+    padding: 25px;
+  }
+
+  .design-highlight {
+    padding: 40px 20px;
+  }
+
+  .button {
+    padding: 13px 20px;
+  }
+}
+
+/* =====================================
+   KONTAKTU FORMA
+   ===================================== */
+
+.contact-form-wrapper {
+  max-width: 950px;
+  margin: 65px auto 0;
+  padding: 45px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--green);
+  border-radius: 9px;
+  box-shadow: var(--shadow);
+}
+
+.contact-form-heading {
+  max-width: 700px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.contact-form-heading h2 {
+  color: var(--green-dark);
+  font-size: clamp(28px, 3.5vw, 38px);
+  line-height: 1.2;
+  margin: 0 0 15px;
+}
+
+.contact-form-heading > p:last-child {
+  color: var(--muted);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: var(--green-dark);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input,
+.form-group select {
+  min-height: 52px;
+}
+
+.form-group textarea {
+  min-height: 145px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(67, 132, 90, 0.12);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #929B93;
+}
+
+.form-required-note {
+  margin: -8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.form-submit {
+  align-self: flex-start;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.form-privacy-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.form-honey {
+  position: absolute;
+  left: -5000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .contact-form-wrapper {
+    margin-top: 45px;
+    padding: 25px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .form-submit {
+    width: 100%;
+    text-align: center;
+  }
+}
